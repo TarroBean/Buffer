@@ -1,0 +1,26 @@
+# Cyberdelia Wildcards - Hair Color #
+black
+brown
+blonde
+red
+auburn
+chestnut
+caramel
+honey
+ginger
+platinum
+silver
+gray
+white
+strawberry blonde
+burgundy
+jet black
+ash blonde
+golden blonde
+dark brown
+light brown
+dirty blonde
+mahogany
+ash brown
+copper
+golden brown
